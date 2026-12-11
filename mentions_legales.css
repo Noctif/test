@@ -1,0 +1,110 @@
+/* Bannière (identique à accueil.css) */
+.banniere {
+    background: var(--couleur_banner);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 2rem;
+    gap: 2rem;
+
+    .partie_txt {
+        flex: 1 1 500px;
+        max-width: 650px;
+
+        .fil_ariane a {
+            text-decoration: none;
+        }
+
+        .txt_titre_banner {
+            margin: 0.5rem 0 1rem 0;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+        }
+    }
+
+    .partie_logo {
+        flex: 1 1 250px;
+        display: flex;
+        justify-content: center;
+
+        .logo_banniere {
+            color: var(--couleur_texte_blanc);
+            width: 70%;
+        }
+    }
+}
+
+/* Grille 2 cartes (Éditeur & Hébergeur) */
+.grille_2_cartes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+    .carte {
+        flex: 1 1 320px;
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+
+        h3 {
+            margin-bottom: 0.4rem;
+        }
+    }
+}
+
+/* Liste d'articles juridiques empilés */
+.liste_articles {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    .carte {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+
+        h3 {
+            margin-bottom: 0.3rem;
+        }
+    }
+}
+
+/* Encart Contact (identique à accueil.css) */
+.boite_contact {
+    background: var(--couleur_box_final);
+    color: var(--couleur_texte_blanc);
+    border-radius: 14px;
+    padding: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+    h2 {
+        margin-bottom: 0.3rem;
+    }
+}
+
+/* Mobile spécifique page mentions légales */
+@media (max-width: 768px) {
+    .banniere {
+        padding: 2rem 1.2rem;
+
+        .partie_logo {
+            order: -1;
+
+            .logo_banniere {
+                width: 55%;
+            }
+        }
+    }
+
+    .boite_contact {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

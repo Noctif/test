@@ -1,0 +1,230 @@
+/* Bannière */
+.banniere {
+    background: var(--couleur_banner);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 2rem;
+    gap: 2rem;
+
+    .partie_txt {
+        flex: 1 1 500px;
+        max-width: 650px;
+
+        .fil_ariane a {
+            text-decoration: none;
+        }
+
+        .txt_titre_banner {
+            margin: 0.5rem 0 1rem 0;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+        }
+    }
+
+    .partie_logo {
+        flex: 1 1 250px;
+        display: flex;
+        justify-content: center;
+
+        .logo_banniere {
+            color: var(--couleur_texte_blanc);
+            width: 70%;
+        }
+    }
+}
+
+/* Grille 3 cartes (Galerie) */
+.grille_3_cartes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+    .carte {
+        flex: 1 1 280px;
+        padding: 1rem;
+
+        &.carte_cachee {
+            display: none;
+        }
+
+        img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 0.5rem;
+        }
+
+        .txt_description {
+            text-align: center;
+        }
+    }
+}
+
+.txt_voir_moins {
+    display: none;
+}
+
+/* Quand la checkbox Galerie est cochée */
+#toggle_galerie:checked {
+    & ~ .grille_3_cartes .carte.carte_cachee {
+        display: block;
+    }
+
+    & ~ .centre_bouton .txt_voir_plus {
+        display: none;
+    }
+
+    & ~ .centre_bouton .txt_voir_moins {
+        display: inline;
+    }
+}
+
+/* Grille 2 cartes (Services & Avis) */
+.grille_2_cartes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+    .carte {
+        flex: 1 1 320px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1rem;
+
+        .titre_icone {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: var(--txt_banniere_taille);
+
+            .icon {
+                width: 24px;
+                height: 24px;
+                flex-shrink: 0;
+            }
+        }
+
+        .lien_fleche {
+            text-decoration: none;
+            font-weight: var(--txt_gras);
+        }
+
+        .entete_avis {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+
+            .avatar {
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                color: var(--couleur_texte_blanc);
+                font-weight: var(--txt_gras);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                &.avatar_orange {
+                    background: var(--couleur_banner);
+                }
+
+                &.avatar_marron {
+                    background: var(--couleur_btn);
+                }
+            }
+        }
+    }
+}
+
+/* Formulaire Votre avis (caché par défaut, ouvert via checkbox) */
+.boite_formulaire {
+    display: none;
+    max-width: 750px;
+    margin: 2rem auto 0 auto;
+    padding: 2rem;
+    background: var(--couleur_beige);
+
+    h2 {
+        margin-bottom: 1.5rem;
+    }
+
+    .ligne_champs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .champ {
+        flex: 1 1 250px;
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+        margin-bottom: 1rem;
+
+        label {
+            font-weight: var(--txt_gras);
+        }
+
+        input, select, textarea {
+            padding: 10px 12px;
+            border: 1px solid var(--couleur_bordure);
+            border-radius: 8px;
+            background: var(--couleur_fond_page);
+            color: var(--couleur_titre);
+            font-family: inherit;
+
+            &:focus {
+                outline: 2px solid var(--couleur_btn);
+                border-color: var(--couleur_btn);
+            }
+        }
+    }
+}
+
+/* Déploiement du formulaire + mise en évidence au clic */
+.checkbox_cachee:checked ~ .boite_formulaire {
+    display: block;
+    border: 2px solid var(--couleur_btn);
+    box-shadow: 0 6px 20px rgba(59, 41, 31, 0.12);
+    animation: apparition_focus 0.3s ease;
+}
+
+
+/* Encart Contact */
+.boite_contact {
+    background: var(--couleur_box_final);
+    color: var(--couleur_texte_blanc);
+    border-radius: 14px;
+    padding: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+    h2 {
+        margin-bottom: 0.3rem;
+    }
+}
+
+/* Mobile spécifique page accueil */
+@media (max-width: 768px) {
+    .banniere {
+        padding: 2rem 1.2rem;
+
+        .partie_logo {
+            display: none;
+        }
+    }
+
+    .boite_contact {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

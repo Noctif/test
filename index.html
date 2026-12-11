@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="commun.css">
+    <link rel="stylesheet" href="accueil.css">
+    <title>Photo Club - Accueil</title>
+</head>
+<body>
+    <!-- Header avec menu hamburger sans JS -->
+    <header class="fond_blanc">
+        <a href="index.html" class="logo titre_couleur">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 565 287" preserveAspectRatio="xMidYMid meet">
+                <g fill="currentColor" fill-rule="evenodd">
+                    <path d="M 8 45 L 154.22 45 L 188.82 2.92 A 8 8 0 0 1 195 0 L 370 0 A 8 8 0 0 1 376.18 2.92 L 410.78 45 L 557 45 A 8 8 0 0 1 557 61 L 407 61 A 8 8 0 0 1 400.82 58.08 L 366.22 16 L 198.78 16 L 164.18 58.08 A 8 8 0 0 1 158 61 L 8 61 A 8 8 0 0 1 8 45 Z" />
+                    <path d="M 8 271 L 557 271 A 8 8 0 0 1 557 287 L 8 287 A 8 8 0 0 1 8 271 Z" />
+                    <path d="M 282.5 34 A 111 111 0 1 1 282.5 256 A 111 111 0 1 1 282.5 34 Z M 282.5 56 A 89 89 0 1 0 282.5 234 A 89 89 0 1 0 282.5 56 Z" />
+                    <path d="M 260 84 L 239.7 122 L 249 114 L 260 125 L 271 114 L 280.3 122 Z" />
+                    <path d="M 237.6 126 L 249 118 L 260 129 L 271 118 L 282.4 126 L 327.73 210.99 A 80 80 0 0 1 209.74 178.25 Z" />
+                    <path d="M 317 117 L 303.1 143 L 309 137 L 317 146 L 325 137 L 330.9 143 Z" />
+                    <path d="M 301 147 L 309 141 L 317 150 L 325 141 L 333 147 L 352.55 183.65 A 80 80 0 0 1 330.62 208.91 L 299.3 150.2 Z" />
+                    <path d="M 7 83 L 36 83 C 57 83 69 93 69 112 C 69 131 57 141 35 141 L 26 141 L 26 173 L 7 173 Z M 26 98 L 26 126 L 34 126 C 44 126 50 121 50 112 C 50 103 44 98 34 98 Z" />
+                    <path d="M 85 83 L 104 83 L 104 119 L 139 119 L 139 83 L 158 83 L 158 173 L 139 173 L 139 135 L 104 135 L 104 173 L 85 173 Z" />
+                    <path d="M 401 83 L 468 83 L 468 99 L 444 99 L 444 173 L 425 173 L 425 99 L 401 99 Z" />
+                    <path d="M 517.5 81 C 543.5 81 560 99 560 128 C 560 157 543.5 175 517.5 175 C 491.5 175 475 157 475 128 C 475 99 491.5 81 517.5 81 Z M 517.5 96 C 503.5 96 495 108 495 128 C 495 148 503.5 160 517.5 160 C 531.5 160 540 148 540 128 C 540 108 531.5 96 517.5 96 Z" />
+                    <path d="M 430 213 C 426 211 422 210 418 210 C 405 210 397 220 397 235 C 397 250 405 260 418 260 C 422 260 426 259 430 257 L 430 251.8 C 426 253.8 422 254.8 418 254.8 C 408.5 254.8 403 247 403 235 C 403 223 408.5 215.2 418 215.2 C 422 215.2 426 216.2 430 218.2 Z" />
+                    <path d="M 438 211 L 443.8 211 L 443.8 253.8 L 464 253.8 L 464 259 L 438 259 Z" />
+                    <path d="M 469 211 L 474.8 211 L 474.8 241 C 474.8 250 479.5 254.8 487 254.8 C 494.5 254.8 499.2 250 499.2 241 L 499.2 211 L 505 211 L 505 241 C 505 253 497.8 260 487 260 C 476.2 260 469 253 469 241 Z" />
+                    <path d="M 516 211 L 532 211 C 542 211 547 215.5 547 222.5 C 547 228 543.5 232 537.5 233.5 C 545 235 549 239.5 549 246 C 549 254 543 259 532 259 L 516 259 Z M 521.8 216 L 521.8 231.5 L 531 231.5 C 537.5 231.5 541.2 228.5 541.2 223.5 C 541.2 218.5 537.5 216 531 216 Z M 521.8 236.5 L 521.8 254 L 531.5 254 C 539 254 543.2 251 543.2 245.5 C 543.2 239.8 539 236.5 531.5 236.5 Z" />
+                </g>
+            </svg>
+        </a>
+
+        <input type="checkbox" id="menu_burger" class="checkbox_cachee">
+        <label for="menu_burger" class="btn_burger titre_couleur menu_fermer" aria-label="Ouvrir le menu">☰</label>
+        <label for="menu_burger" class="btn_burger titre_couleur menu_ouvert" aria-label="Ouvrir le menu">X</label>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="titre_couleur txt">Accueil</a></li>
+                <li><a href="a_propos.html" class="titre_couleur txt">À propos</a></li>
+                <li><a href="#" class="titre_couleur txt">Services et activités</a></li>
+                <li><a href="#" class="titre_couleur txt">Nous contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Bannière -->
+        <section class="banniere">
+            <div class="partie_txt">
+                <p class="txt_lien fil_ariane "><a href="index.html">ACCUEIL</a></p>
+                <h1 class="txt_titre_banner titre_couleur">Présentation</h1>
+                <p class="txt titre_couleur">Que vous soyez débutant ou confirmé, rejoignez un espace d'entraide ouvert à tous les niveaux. Sorties photo, ateliers pratiques et expositions : apprenez à maîtriser la lumière et partagez vos clichés, même sans équipement coûteux.</p>
+                <a href="#" class="btn_lien btn_marron txt">Se renseigner / s’inscrire</a>
+            </div>
+            <div class="partie_logo">
+                <svg class="logo_banniere" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 565 287" preserveAspectRatio="xMidYMid meet">
+                    <g fill="currentColor" fill-rule="evenodd">
+                        <path d="M 8 45 L 154.22 45 L 188.82 2.92 A 8 8 0 0 1 195 0 L 370 0 A 8 8 0 0 1 376.18 2.92 L 410.78 45 L 557 45 A 8 8 0 0 1 557 61 L 407 61 A 8 8 0 0 1 400.82 58.08 L 366.22 16 L 198.78 16 L 164.18 58.08 A 8 8 0 0 1 158 61 L 8 61 A 8 8 0 0 1 8 45 Z" />
+                        <path d="M 8 271 L 557 271 A 8 8 0 0 1 557 287 L 8 287 A 8 8 0 0 1 8 271 Z" />
+                        <path d="M 282.5 34 A 111 111 0 1 1 282.5 256 A 111 111 0 1 1 282.5 34 Z M 282.5 56 A 89 89 0 1 0 282.5 234 A 89 89 0 1 0 282.5 56 Z" />
+                        <path d="M 260 84 L 239.7 122 L 249 114 L 260 125 L 271 114 L 280.3 122 Z" />
+                        <path d="M 237.6 126 L 249 118 L 260 129 L 271 118 L 282.4 126 L 327.73 210.99 A 80 80 0 0 1 209.74 178.25 Z" />
+                        <path d="M 317 117 L 303.1 143 L 309 137 L 317 146 L 325 137 L 330.9 143 Z" />
+                        <path d="M 301 147 L 309 141 L 317 150 L 325 141 L 333 147 L 352.55 183.65 A 80 80 0 0 1 330.62 208.91 L 299.3 150.2 Z" />
+                        <path d="M 7 83 L 36 83 C 57 83 69 93 69 112 C 69 131 57 141 35 141 L 26 141 L 26 173 L 7 173 Z M 26 98 L 26 126 L 34 126 C 44 126 50 121 50 112 C 50 103 44 98 34 98 Z" />
+                        <path d="M 85 83 L 104 83 L 104 119 L 139 119 L 139 83 L 158 83 L 158 173 L 139 173 L 139 135 L 104 135 L 104 173 L 85 173 Z" />
+                        <path d="M 401 83 L 468 83 L 468 99 L 444 99 L 444 173 L 425 173 L 425 99 L 401 99 Z" />
+                        <path d="M 517.5 81 C 543.5 81 560 99 560 128 C 560 157 543.5 175 517.5 175 C 491.5 175 475 157 475 128 C 475 99 491.5 81 517.5 81 Z M 517.5 96 C 503.5 96 495 108 495 128 C 495 148 503.5 160 517.5 160 C 531.5 160 540 148 540 128 C 540 108 531.5 96 517.5 96 Z" />
+                        <path d="M 430 213 C 426 211 422 210 418 210 C 405 210 397 220 397 235 C 397 250 405 260 418 260 C 422 260 426 259 430 257 L 430 251.8 C 426 253.8 422 254.8 418 254.8 C 408.5 254.8 403 247 403 235 C 403 223 408.5 215.2 418 215.2 C 422 215.2 426 216.2 430 218.2 Z" />
+                        <path d="M 438 211 L 443.8 211 L 443.8 253.8 L 464 253.8 L 464 259 L 438 259 Z" />
+                        <path d="M 469 211 L 474.8 211 L 474.8 241 C 474.8 250 479.5 254.8 487 254.8 C 494.5 254.8 499.2 250 499.2 241 L 499.2 211 L 505 211 L 505 241 C 505 253 497.8 260 487 260 C 476.2 260 469 253 469 241 Z" />
+                        <path d="M 516 211 L 532 211 C 542 211 547 215.5 547 222.5 C 547 228 543.5 232 537.5 233.5 C 545 235 549 239.5 549 246 C 549 254 543 259 532 259 L 516 259 Z M 521.8 216 L 521.8 231.5 L 531 231.5 C 537.5 231.5 541.2 228.5 541.2 223.5 C 541.2 218.5 537.5 216 531 216 Z M 521.8 236.5 L 521.8 254 L 531.5 254 C 539 254 543.2 251 543.2 245.5 C 543.2 239.8 539 236.5 531.5 236.5 Z" />
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Section Galerie -->
+        <section class="conteneur">
+            <h2 class="txt_titre titre_couleur">Galerie</h2>
+            <p class="txt txt_couleur sous_titre_section">Le regard de nos membres capturé en images.</p>
+            
+            <!-- Checkbox cachée pour afficher/masquer les 3 cartes suivantes -->
+            <input type="checkbox" id="toggle_galerie" class="checkbox_cachee">
+
+            <div class="grille_3_cartes">
+                <figure class="carte fond_blanc" tabindex="0">
+                    <img src="images/galerie/Cheval.jpg" alt="un cheval qui mange de l'herbe dans un parc">
+                    <figcaption class="txt_description txt_couleur"><b>Animalier</b> — Lumière dorée au pré.</figcaption>
+                </figure>
+                <figure class="carte fond_blanc" tabindex="0">
+                    <img src="images/galerie/Foret.jpg" alt="photo d'une foret avec un brouillard en fond">
+                    <figcaption class="txt_description txt_couleur"><b>Paysage & Nature</b> — Couleurs d'automne en altitude.</figcaption>
+                </figure>
+                <figure class="carte fond_blanc" tabindex="0">
+                    <img src="images/galerie/ancien.jpg" alt="photo de maison avec une architecture ancienne">
+                    <figcaption class="txt_description txt_couleur"><b>Urbain & Architecture</b> — Ruelle pittoresque fleurie.</figcaption>
+                </figure>
+
+                <!-- 3 nouvelles cartes cachées par défaut -->
+                <figure class="carte fond_blanc carte_cachee" tabindex="0">
+                    <img src="images/galerie/Singe.jpg" alt="portrait rapproché d'un macaque au pelage dense">
+                    <figcaption class="txt_description txt_couleur"><b>Animalier</b> — Regard vif en gros plan.</figcaption>
+                </figure>
+                <figure class="carte fond_blanc carte_cachee" tabindex="0">
+                    <img src="images/galerie/foret_automne.jpg" alt="rayons de soleil filtrant à travers les arbres dorés en automne">
+                    <figcaption class="txt_description txt_couleur"><b>Paysage & Nature</b> — Rayons dorés sous les feuilles d'automne.</figcaption>
+                </figure>
+                <figure class="carte fond_blanc carte_cachee" tabindex="0">
+                    <img src="images/galerie/facade_croisement.jpg" alt="immeubles urbains éclairés par la lumière chaude de fin de journée">
+                    <figcaption class="txt_description txt_couleur"><b>Urbain & Architecture</b> — Façades baignées par l'heure dorée.</figcaption>
+                </figure>
+            </div>
+
+            <div class="centre_bouton">
+                <label for="toggle_galerie" class="btn_lien btn_marron txt" tabindex="0">
+                    <span class="txt_voir_plus">Voir plus →</span>
+                    <span class="txt_voir_moins">Voir moins ↑</span>
+                </label>
+            </div>
+        </section>
+
+        <hr class="separateur">
+
+        <!-- Section Services et activités -->
+        <section class="conteneur">
+            <h2 class="txt_titre titre_couleur">Nos services et activités</h2>
+            <p class="txt txt_couleur sous_titre_section">Sorties, ateliers et expositions ouverts à tous.</p>
+            
+            <div class="grille_2_cartes">
+                <article class="carte fond_blanc" tabindex="0">
+                    <h3 class="titre_icone titre_couleur">
+                        <svg class="icon titre_couleur" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">  
+                            <rect x="3" y="7" width="18" height="13" rx="2.5" ry="2.5" />
+                            <path d="M8.5 7V5a1.5 1.5 0 0 1 1.5-1.5h4A1.5 1.5 0 0 1 15.5 5v2" />
+                            <line x1="3" y1="12.5" x2="10" y2="12.5" />
+                            <line x1="14" y1="12.5" x2="21" y2="12.5" />
+                            <rect x="10" y="10.5" width="4" height="4" rx="1" ry="1" />
+                        </svg>
+                        <span>Accompagnement & entraide</span>
+                    </h3>
+                    <p class="txt txt_couleur">Pas besoin de matériel pro pour débuter : bénéficiez de conseils techniques personnalisés, d'échanges entre passionnés et d'infos sur le matériel accessible.</p>
+                    <a href="#" class="txt lien_txt_couleur lien_fleche">Découvrir nos services →</a>
+                </article>
+
+                <article class="carte fond_blanc" tabindex="0">
+                    <h3 class="titre_icone titre_couleur">
+                        <svg class="icon titre_couleur" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4.5" width="18" height="16.5" rx="2.5" ry="2.5" />
+                            <line x1="8" y1="2.5" x2="8" y2="6.5" />
+                            <line x1="16" y1="2.5" x2="16" y2="6.5" />
+                            <line x1="3" y1="9.5" x2="21" y2="9.5" />
+                            <polyline points="9 15 11.2 17.2 15.5 13" />
+                        </svg>
+                        <span>Sorties, ateliers & expos</span>
+                    </h3>
+                    <p class="txt txt_couleur">Participez à nos ateliers pratiques, nos sorties photo en groupe (paysage, rue, portrait...) et nos expositions ouvertes à tous les niveaux.</p>
+                    <a href="#" class="txt lien_txt_couleur lien_fleche">Découvrir nos activités →</a>
+                </article>
+            </div>
+        </section>
+
+        <hr class="separateur">
+
+        <!-- Section Avis + Formulaire dépliable sans JS -->
+        <section class="conteneur">
+            <h2 class="txt_titre titre_couleur">Avis</h2>
+            <p class="txt txt_couleur sous_titre_section">Ce que nos membres disent de leur expérience au club.</p>
+            
+            <div class="grille_2_cartes">
+                <article class="carte fond_blanc" tabindex="0">
+                    <div class="entete_avis">
+                        <div class="avatar avatar_orange">L</div>
+                        <div>
+                            <h3 class="titre_couleur txt">Lucas</h3>
+                            <p class="txt_description txt_couleur">Débutant</p>
+                        </div>
+                    </div>
+                    <p class="txt txt_couleur">« Je suis venu à ma première sortie avec juste mon smartphone. Personne ne juge, on m'a tout de suite donné des astuces de cadrage et de lumière ! »</p>
+                </article>
+
+                <article class="carte fond_blanc" tabindex="0">
+                    <div class="entete_avis">
+                        <div class="avatar avatar_marron">C</div>
+                        <div>
+                            <h3 class="titre_couleur txt">Chloé</h3>
+                            <p class="txt_description txt_couleur">Amateur</p>
+                        </div>
+                    </div>
+                    <p class="txt txt_couleur">« Super ambiance conviviale. Les ateliers pratiques m'ont permis de comprendre enfin les réglages et de participer à ma première expo. »</p>
+                </article>
+            </div>
+
+            <!-- Checkbox cachée qui contrôle l'ouverture du formulaire -->
+            <input type="checkbox" id="toggle_avis" class="checkbox_cachee">
+
+            <div class="centre_bouton">
+                <label for="toggle_avis" class="btn_lien btn_marron txt">Laissez-nous votre avis →</label>
+            </div>
+
+            <!-- Formulaire affiché au clic avec focus visuel -->
+            <div class="carte boite_formulaire" tabindex="0">
+                <h2 class="txt_sous_titre titre_couleur">Votre avis</h2>
+                <form action="#" method="post">
+                    <div class="ligne_champs">
+                        <div class="champ">
+                            <label for="prenom" class="txt titre_couleur">Prénom</label>
+                            <input type="text" id="prenom" name="prenom" placeholder="Ex: Paul" class="txt">
+                        </div>
+                        <div class="champ">
+                            <label for="profil" class="txt titre_couleur">Votre profil</label>
+                            <select id="profil" name="profil" class="txt">
+                                <option value="">Choisissez votre profil...</option>
+                                <option value="debutant">Débutant</option>
+                                <option value="amateur">Amateur</option>
+                                <option value="confirme">Confirmé</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="champ">
+                        <label for="message" class="txt titre_couleur">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Partagez votre ressenti sur les sorties, ateliers..." class="txt"></textarea>
+                    </div>
+
+                    <div class="centre_bouton">
+                        <button type="submit" class="btn_lien btn_marron txt">Envoyer</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Encart Contact -->
+        <section class="conteneur">
+            <div class="boite_contact">
+                <div>
+                    <h2 class="txt_sous_titre">Une question ? Contactez-nous</h2>
+                    <p class="txt">Débutant ou passionné, faisons connaissance.</p>
+                </div>
+                <a href="#" class="btn_lien btn_jaune txt">Nous contacter →</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer identique au PDF -->
+    <footer class="pied_page">
+        <div class="contenu_footer conteneur">
+            <div class="colonne_marque">
+                <h3 class="titre_couleur txt">Photo Club</h3>
+                <p class="txt_lien titre_couleur">Le plaisir de photographier, ensemble.</p>
+                <p class="txt_description titre_couleur slogan">La photographie, une passion à partager.</p>
+            </div>
+            <div class="liens_footer">
+                <ul>
+                    <li><a href="index.html" class="txt_lien titre_couleur">Accueil</a></li>
+                    <li><a href="#" class="txt_lien titre_couleur">À propos</a></li>
+                    <li><a href="#" class="txt_lien titre_couleur">Services et activités</a></li>
+                    <li><a href="#" class="txt_lien titre_couleur">Contact</a></li>
+                </ul>
+                <ul>
+                    <li><a href="mentions_legales.html" class="txt_description titre_couleur">Mentions légales</a></li>
+                    <li><a href="#" class="txt_description titre_couleur">Confidentialité</a></li>
+                    <li><a href="#" class="txt_description titre_couleur">Accessibilité</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

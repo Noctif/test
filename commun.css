@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+:root {
+    /* Variables couleurs */
+    --couleur_titre: #3B291F;
+    --couleur_paragraphe: #75604C;
+    --couleur_btn: #B65A2B;
+    --couleur_btn_jaune: #FFD66B;
+    --couleur_texte_blanc: #FFFDF8;
+    --couleur_fond_page: #FBF7EF;
+    --couleur_box_final: #80543C;
+    --couleur_banner: #E5A93B;
+    --couleur_bordure: #E6DDD0;
+    --couleur_beige: #F5E7CE;
+
+    /* Variables tailles texte */
+    --txt_titre_banner_taille: 54px;
+    --txt_titre_taille: 34px;
+    --txt_sous_titre_taille: 24px;
+    --txt_banniere_taille: 20px;
+    --txt_taille: 16px;
+    --txt_lien_taille: 14px;
+    --txt_description_taille: 12px;
+
+    --txt_regular: 400;
+    --txt_gras: 700;
+
+    --police_txt: 'Lato', sans-serif;
+    --police_titre: 'Lora', serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--couleur_fond_page);
+    font-family: var(--police_txt);
+    line-height: 1.5;
+
+    svg, img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    textarea {
+        resize: none;
+    }
+}
+
+.checkbox_cachee {
+    display: none;
+}
+
+/* Header & Menu Hamburger Flexbox */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 32px;
+    border-bottom: 1px solid var(--couleur_bordure);
+
+    .logo {
+        width: 90px;
+    }
+
+    .btn_burger {
+        display: none;
+        font-size: 28px;
+        cursor: pointer;
+        user-select: none;
+    }
+
+    nav {
+        width: 75%;
+
+        ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        a {
+            text-decoration: none;
+            font-weight: var(--txt_gras);
+        }
+
+        a:hover{
+            color: var(--couleur_btn);
+            border-bottom: 4px solid var(--couleur_btn);
+            border-radius: 0.15rem;
+            padding: 0.5rem 0 ;
+            
+        }
+    }
+}
+
+/* Tous les titres dans le main en regular */
+main {
+    h1, h2, h3, h4, h5, h6 {
+        font-weight: var(--txt_regular);
+    }
+}
+
+/* Fil d'Ariane même couleur que les paragraphes */
+.fil_ariane,
+.fil_ariane a {
+    color: var(--couleur_paragraphe);
+    text-decoration: none;
+}
+
+/* Classes typographiques et couleurs */
+.titre_couleur {
+    color: var(--couleur_titre);
+}
+
+.txt_titre_banner {
+    font-size: var(--txt_titre_banner_taille);
+    font-family: var(--police_titre);
+    line-height: 1.1;
+}
+
+.txt_titre {
+    font-size: var(--txt_titre_taille);
+    font-family: var(--police_titre);
+}
+
+.txt_sous_titre {
+    font-size: var(--txt_sous_titre_taille);
+    font-family: var(--police_titre);
+}
+
+.txt_couleur {
+    color: var(--couleur_paragraphe);
+}
+
+.txt {
+    font-size: var(--txt_taille);
+    font-family: var(--police_txt);
+}
+
+.txt_lien {
+    font-size: var(--txt_lien_taille);
+}
+
+.txt_description {
+    font-size: var(--txt_description_taille);
+}
+
+.lien_txt_couleur {
+    color: var(--couleur_btn);
+}
+
+.fond_blanc {
+    background: var(--couleur_texte_blanc);
+}
+
+/* Conteneur et cartes */
+.conteneur {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+.sous_titre_section {
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.carte {
+    border: 1px solid var(--couleur_bordure);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.separateur {
+    border: 0;
+    border-top: 1px solid var(--couleur_bordure);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Boutons */
+.btn_lien {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: var(--txt_gras);
+    border: none;
+    cursor: pointer;
+
+    &.btn_marron {
+        background: var(--couleur_btn);
+        color: var(--couleur_texte_blanc);
+    }
+
+    &.btn_jaune {
+        background: var(--couleur_btn_jaune);
+        color: var(--couleur_titre);
+    }
+}
+
+.centre_bouton {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* Footer */
+.pied_page {
+    border-top: 1px solid var(--couleur_bordure);
+    background: var(--couleur_banner);
+    margin-top: 2rem;
+
+    .contenu_footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 2rem;
+
+        .colonne_marque {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+
+            .slogan {
+                margin-top: 0.5rem;
+            }
+        }
+
+        .liens_footer {
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            gap: 3rem;
+
+            ul {
+                list-style: none;
+                display: flex;;
+                flex-direction: row;
+                gap: 0.5rem;
+
+                a {
+                    text-decoration: none;
+                    font-weight: var(--txt_gras);
+                }
+            }
+        }
+    }
+}
+
+/* Version Mobile */
+@media (max-width: 768px) {
+    header {
+        padding: 12px 20px;
+
+        .menu_fermer {
+            display: block;
+        }
+
+        .menu_ouvert {
+            display: none;
+        }
+
+        nav {
+            display: none;
+            width: 100%;
+            margin-top: 0.8rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--couleur_bordure);
+
+            ul {
+                width: 100%;
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+        }
+
+        .checkbox_cachee:checked ~ .menu_fermer {
+            display: none;
+        }
+
+        .checkbox_cachee:checked ~ .menu_ouvert {
+            display: block;
+        }
+
+        .checkbox_cachee:checked ~ nav {
+            display: flex;
+        }
+    }
+
+    .txt_titre_banner {
+        font-size: 36px;
+    }
+
+    .txt_titre {
+        font-size: 28px;
+    }
+
+    .conteneur {
+        padding: 2rem 1.2rem;
+    }
+
+
+    .txt_titre_banner {
+        font-size: 36px;
+    }
+
+    .txt_titre {
+        font-size: 28px;
+    }
+
+    .conteneur {
+        padding: 2rem 1.2rem;
+    }
+}
